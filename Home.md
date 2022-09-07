@@ -9,4 +9,4 @@
 
 🧭 Navigeer door deze repository heen.
 - [💻 Code](https://github.com/JustinLung/your-tribe-for-life-profile-card)
-- [📗 Issues](https://github.com/DaanKorver/JustinLung/your-tribe-for-life-profile-card/issues)
+- [📗 Issues](https://github.com/JustinLung/your-tribe-for-life-profile-card/issues)
