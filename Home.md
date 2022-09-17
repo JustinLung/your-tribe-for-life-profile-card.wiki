@@ -5,7 +5,7 @@
 - [🎨 Ontwerp](https://github.com/JustinLung/your-tribe-for-life-profile-card/wiki/%F0%9F%8E%A8-Ontwerp)
 - [🔨 Bouwen](https://github.com/JustinLung/your-tribe-for-life-profile-card/wiki/%F0%9F%94%A8-Bouwen)
 - [✨ Testen](https://github.com/JustinLung/your-tribe-for-life-profile-card/wiki/%E2%9C%A8-Testen)
-- [💻 Code conventies](https://github.com/JustinLung/your-tribe-for-life-profile-card/wiki/%F0%9F%92%BB-Code-conventies)
+- [💻 Integreren](https://github.com/JustinLung/your-tribe-for-life-profile-card/wiki/%F0%9F%92%BB-Integreren)
 
 🧭 Navigeer door deze repository heen.
 - [💻 Code](https://github.com/JustinLung/your-tribe-for-life-profile-card)
