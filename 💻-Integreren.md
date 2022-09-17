@@ -1,0 +1,1 @@
+De website heb ik gehost via [Vercel](https://vercel.com/dashboard), aangezien dat erg makkelijk gaat. De website staat nu live op deze [link](https://your-tribe-for-life-profile-card-seven.vercel.app/)
