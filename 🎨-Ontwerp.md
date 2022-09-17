@@ -13,4 +13,6 @@ Na het schetsen op pen & papier, ben ik verder gegaan naar hi-fi schetsen met be
 ## Figma
 ![Figma Hi Fi Sketch](https://github.com/JustinLung/your-tribe-for-life-profile-card/blob/main/static/docs/weatherApp.png?raw=true)
 
+[Figma Prototype](https://www.figma.com/file/RHnHxm4FLrZBEJujZpPyau/Untitled?node-id=0%3A1)
+
 Na de ontwerpfase, ben ik verder gegaan naar de bouwfase.
