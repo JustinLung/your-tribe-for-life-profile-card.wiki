@@ -1,0 +1,1 @@
+Tijdens de testfase, heb ik mijn applicatie getest doormiddel van lighthouse, om te checken of mijn applicatie de checks heeft behaald.
