@@ -1,4 +1,4 @@
-✨ Welcome to the performance-matters-companion-app wiki!
+✨ Welcome to the your-tribe-for-life-profile-card wiki!
 
 🧭 Navigeer door deze wiki heen.
 - [👀 Analyse](https://github.com/JustinLung/your-tribe-for-life-profile-card/wiki/%F0%9F%91%80-Analyse)
